@@ -1,0 +1,20 @@
+
+> mamasan-blog-frontend@0.1.0 dev
+> next dev
+
+ ⚠ Port 3000 is in use by process 65835, using available port 3001 instead.
+   ▲ Next.js 15.4.7
+   - Local:        http://localhost:3001
+   - Network:      http://192.168.1.7:3001
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 2.4s
+ ○ Compiling / ...
+ ✓ Compiled / in 8.9s (4288 modules)
+ GET / 200 in 13107ms
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /favicon.ico in 1654ms (2553 modules)
+ GET /favicon.ico 200 in 1833ms
+[?25h
